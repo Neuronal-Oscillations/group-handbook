@@ -15,3 +15,4 @@ hooks:
 plugins:
   - search
   - awesome-nav
+  - encryptcontent
