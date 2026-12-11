@@ -15,4 +15,5 @@ hooks:
 plugins:
   - search
   - awesome-nav
-  - encryptcontent
+  - encryptcontent:
+    global_password: "neuosc2025"
