@@ -1,6 +1,6 @@
 # Publishing research
 
-## Funder policies
+## Funder policiess
 
 To comply with the [Wellcome Trust Open Access (OA) policy](https://wellcome.org/research-funding/guidance/ending-a-grant/open-access-guidance/open-access-policy), when publishing your research, please make sure that:  
 - The Author Accepted Manuscript (AAM) is made freely available from [EuropePMC](https://plus.europepmc.org/home) upon publication (**Wellcome does not allow any embargo!**)  
