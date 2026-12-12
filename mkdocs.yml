@@ -1,19 +1,18 @@
-
 site_name: Neuronal Oscillations
 
 theme:
-    name: material
-    features:
-      - navigation.tabs
-      - navigation.sections
-      - navigation.top
-      - toc.integrate
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - toc.integrate
 
 hooks:
   - docs/hooks.py
 
 plugins:
-  - search
-  - awesome-nav
-  - encryptcontent:
-      global_password: "neuosc2025"
+  search: {}
+  awesome-nav: {}
+  encryptcontent:
+    global_password: "neuosc2025"
