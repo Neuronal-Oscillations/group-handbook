@@ -256,7 +256,7 @@ Once the experiment runs smoothly, participant recruitment and data collection c
 
 ## 8. Full study
 
-## Using SONA Systems for recruitment
+### Using SONA Systems for recruitment
 
 SONA is a convenient way to recruit participants for both online and lab-based studies. Oxford has two SONA sites:
 
