@@ -15,4 +15,5 @@ plugins:
   search: {}
   awesome-nav: {}
   encryptcontent:
+    title_prefix: ''
     global_password: "neuosc2025"
