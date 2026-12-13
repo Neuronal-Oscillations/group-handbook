@@ -1,6 +1,6 @@
 # How to set up a study 
 ## Purpose
-Here, you can find information for setting up a study at OxCIN. 
+Information on setting up a study at OHBA. 
 
 ## Steps
 1. Secure funding
@@ -11,8 +11,7 @@ Here, you can find information for setting up a study at OxCIN.
 6. Obtain Calpendo project code
 7. Pilot
 
-## Funding 
-#### Project Proposal
+## Project Proposal
 
 New projects should be associated with a proposal to document the core of a given study. A project proposal should be succinct and composed of a set of slides (~6–8) with the following content:
 
@@ -24,13 +23,12 @@ New projects should be associated with a proposal to document the core of a give
 
 - **Introduction**
 
-- **Project Significance**
-
-- **Research Question**
+     -Project Significance
+  - Research Question
 
 - **Project Objectives**
 
-- **Specific Aims and/or Hypotheses**
+- Specific Aims and/or Hypotheses
 
 - **Methodology**
     - Paradigm  
