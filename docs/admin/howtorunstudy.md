@@ -66,12 +66,6 @@ New projects should be associated with a proposal to document the core of a give
 
 ---
 
-#### Departmental Guidelines
-
-Please note the departmental guidelines to follow when applying for any funding (including small applications; anything that implies funds coming in).
-
----
-
 ## Contact experimental support
 For any type of study you run at OxCIN, you must make contact with the appropriate experimental support team at this stage. This is required so that they can help you ensure that the study is feasible. They can help you set up the lab (including manufactiring additional equipment) and plan your experiment. Depending on the equipment you want to use, approach the relevant people:
 
