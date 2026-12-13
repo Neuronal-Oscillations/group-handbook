@@ -200,7 +200,6 @@ Useful links:
 
 The Department of Psychiatry's Clinical Research Governance Co-ordinator, **Tasneem Ritchie**, can also provide guidance.
 
----
 
 ## 4. WIP presentation @ OxCIN United 
 As we are part of OxCIN, in order to get access to the scanning equipment, we have to each do a presentation at [OxCIN United’s Work in Progress (WIP) meeting](https://www.oxcin.ox.ac.uk/about/communications/wips/a-guide-to-preparing-for-your-wip). This can be done before or after ethics approval is in place - doesn’t matter as long as it is done before any testing commences. It is a good idea to email [oxcin-admin@ndcn.ox.ac.uk](mailto:oxcin-admin@ndcn.ox.ac.uk) to ask whether specialist audience could be present at your WIP talk (e.g., OPM-MEG experts) to ensure most useful feedback. 
@@ -234,7 +233,6 @@ OHBA does not have EEG facilities anymore, except if EEG is to be used in conjun
 ### NIBS
 For all non-invasive brain stimulation projects (TMS, TCS), contact [Melanie Fleming](mailto:melanie.fleming@ndcn.ox.ac.uk). 
 
----
 
 ## 6. Obtain Calpendo project code and book labs 
 Now, follow the [procedure](https://unioxfordnexus.sharepoint.com/sites/OXIN-HUB/Policies%20and%20Guidelines/Forms/AllItems.aspx?id=%2Fsites%2FOXIN%2DHUB%2FPolicies%20and%20Guidelines%2FMEG%5FUser%5FGuides%2FCalpendo%5FNew%5FProject%5FTutorial%2Epdf&parent=%2Fsites%2FOXIN%2DHUB%2FPolicies%20and%20Guidelines%2FMEG%5FUser%5FGuides) to obtain a project code for booking the labs. Please note that this is not the procedure for MRI projects: your project code will be given to you by the radiographers after your scanner induction. Do not attempt to request it on Calpendo by yourself. 
