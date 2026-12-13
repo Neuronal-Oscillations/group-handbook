@@ -12,7 +12,7 @@ Information on setting up a study at OHBA.
 7. Pilot study
 8. Fill study
 
-## Project Proposal
+## 1. Project Proposal
 
 New projects should be associated with a proposal to document the core of a given study. A project proposal should be succinct and composed of a set of slides (~6–8) with the following content:
 
