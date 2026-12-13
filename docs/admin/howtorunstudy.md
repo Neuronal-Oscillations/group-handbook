@@ -1,5 +1,5 @@
 # How to set up a study 
-## Purpose
+
 Information on setting up a study at OHBA. 
 
 ## Steps
