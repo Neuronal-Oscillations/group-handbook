@@ -19,40 +19,34 @@ New projects should be associated with a proposal to document the core of a give
 
 - **Title**
     - Project title  
-      - Collaborators  
+    - Collaborators  
 
 - **Introduction**
-
-     -Project Significance
-  - Research Question
+    - Project Significance
+    - Research Question
 
 - **Project Objectives**
-
-- Specific Aims and/or Hypotheses
+    - Specific Aims and/or Hypotheses
 
 - **Methodology**
     - Paradigm  
-      - Timing information  
-      - Conditions  
-      - Number of trials  
-
-- **Participants and Sample Size**
-
-- **Data Collection**
+          - Timing information  
+          - Conditions  
+          - Number of trials  
+    - Participants and Sample Size
+    - Data Collection
 
 - **Data Analysis**
-    - ERF / TRFs / MVPA  
-      - Source modelling  
-      - Statistics  
+    - ERF / TRFs / MVPA
+    -  Source modelling
+    -  Statistics  
 
 - **Timeline**
     - e.g., Gantt chart  
 
 - **Expected Outcomes**
-
-- **Scientific Contribution**
-
-- **Impact on Brain Health**
+    - Scientific Contribution
+    - Impact on Brain Health
 
 ---
 
