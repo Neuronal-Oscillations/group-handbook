@@ -10,7 +10,7 @@ Information on setting up a study at OHBA.
 5. Obtain experimental equipment and training 
 6. Obtain Calpendo project code
 7. Pilot study
-8. Fill study
+8. Full study
 
 ## 1. Project Proposal
 
@@ -67,7 +67,7 @@ New projects should be associated with a proposal to document the core of a give
 
 ---
 
-### Experimental support
+## 2. Experimental support
 For any type of study you run at OxCIN, you must make contact with the appropriate experimental support team at this stage. This is required so that they can help you ensure that the study is feasible. They can help you set up the lab (including manufactiring additional equipment) and plan your experiment. Depending on the equipment you want to use, approach the relevant people:
 
 - **MEG / OPM-MEG / EEG**  
@@ -83,7 +83,7 @@ For any type of study you run at OxCIN, you must make contact with the appropria
 ---
 
 
-## Standard ethics
+## 3a. Standard ethics
 
 ### Creating and shaping your ethics application
 
@@ -188,7 +188,7 @@ Once you have internal approval, submit the application on Worktribe.
 - Questions can be sent to [ethics@medsci.ox.ac.uk](mailto:ethics@medsci.ox.ac.uk?subject=question).
 - Example: an [approved application for OPM recordings](https://www.neuosc.com/_files/archives/daa417_9e7d60e900c94d89b88241c4be3a6873.zip?dn=v1.0_final_docs.zip) (zip)
 
-## NHS ethics
+## 3b. NHS ethics
 
 NHS ethics is more complicated. Use the [HRA decision tool](https://www.hra-decisiontools.org.uk/ethics/index.html) to find out whether NHS Research Ethics Committee (REC) approval is required.
 
@@ -202,10 +202,10 @@ The Department of Psychiatry's Clinical Research Governance Co-ordinator, **Tasn
 
 ---
 
-## WIP presentation @ OxCIN United 
+## 4. WIP presentation @ OxCIN United 
 As we are part of OxCIN, in order to get access to the scanning equipment, we have to each do a presentation at [OxCIN United’s Work in Progress (WIP) meeting](https://www.oxcin.ox.ac.uk/about/communications/wips/a-guide-to-preparing-for-your-wip). This can be done before or after ethics approval is in place - doesn’t matter as long as it is done before any testing commences. It is a good idea to email [oxcin-admin@ndcn.ox.ac.uk](mailto:oxcin-admin@ndcn.ox.ac.uk) to ask whether specialist audience could be present at your WIP talk (e.g., OPM-MEG experts) to ensure most useful feedback. 
 
-## Obtaining access to experimental equipment 
+## 5. Obtaining access to experimental equipment 
 After 1) submitting ethics, 2)  WIP talk, 3)  contacting  the experimental support and (if applicable) radiographers access and training can be requested. 
 
 ### MRI
@@ -236,13 +236,15 @@ For all non-invasive brain stimulation projects (TMS, TCS), contact [Melanie Fle
 
 ---
 
-## Obtain Calpendo project code and book labs 
+## 6. Obtain Calpendo project code and book labs 
 Now, follow the [procedure](https://unioxfordnexus.sharepoint.com/sites/OXIN-HUB/Policies%20and%20Guidelines/Forms/AllItems.aspx?id=%2Fsites%2FOXIN%2DHUB%2FPolicies%20and%20Guidelines%2FMEG%5FUser%5FGuides%2FCalpendo%5FNew%5FProject%5FTutorial%2Epdf&parent=%2Fsites%2FOXIN%2DHUB%2FPolicies%20and%20Guidelines%2FMEG%5FUser%5FGuides) to obtain a project code for booking the labs. Please note that this is not the procedure for MRI projects: your project code will be given to you by the radiographers after your scanner induction. Do not attempt to request it on Calpendo by yourself. 
 
-## Piloting 
+## 7. Piloting 
 At this point, your project code on Calpendo will most likely be set to "restricted" (unless this is a structural MRI scan). This is due to the need to pilot the project with the experimental support officer before recruiting participants. Speak to the experimental support team to arrange piloting. OxCIN offers up to two free pilot sessions - additional pilots (required in case that the first two were not successful) have to be paid for at the standard hourly rate for the equipment used. 
 
 Once that is done and the experiment runs smoothly, you can recruit participants and collect data! 
+
+## 8. Full study 
 
 ## Using SONA Systems for recruitment 
 SONA is a great way to recruit participants for both online and standard studies. Oxford has two SONA sites: 
