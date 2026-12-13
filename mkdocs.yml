@@ -20,3 +20,5 @@ plugins:
     title_prefix: ''
     global_password: "neuosc2025"
 
+extra_css:
+  - stylesheets/extra.css
