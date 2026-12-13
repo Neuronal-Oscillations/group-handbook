@@ -2,6 +2,7 @@ site_name: Neuronal Oscillations
 
 theme:
   name: material
+  favicon: assets/NeuOsc-favicon-512.svg
   features:
     - navigation.tabs
     - navigation.sections
@@ -18,6 +19,3 @@ plugins:
     title_prefix: ''
     global_password: "neuosc2025"
 
-theme:
-  name: mkdocs
-  favicon: assets/NeuOsc-favicon-512.svg
