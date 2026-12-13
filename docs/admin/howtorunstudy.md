@@ -65,7 +65,7 @@ New projects should be associated with a proposal to document the core of a give
 - [Other funding opportunities](https://unioxfordnexus-my.sharepoint.com/:x:/g/personal/psyc0293_ox_ac_uk/EcoLJo6Xx8NOtucnNnfrMdMBSoRztV3FRjrYrmrJabu6zw?e=lX26CS)
 - [Internal research funding](https://www.medsci.ox.ac.uk/research/internal-research-funding/internal-research-funding)
 
----
+
 
 ## 2. Experimental support
 For any type of study you run at OxCIN, you must make contact with the appropriate experimental support team at this stage. This is required so that they can help you ensure that the study is feasible. They can help you set up the lab (including manufactiring additional equipment) and plan your experiment. Depending on the equipment you want to use, approach the relevant people:
@@ -80,7 +80,7 @@ For any type of study you run at OxCIN, you must make contact with the appropria
 - **NIBS**  
   Dr Melanie Fleming — [melanie.fleming@ndcn.ox.ac.uk](mailto:melanie.fleming@ndcn.ox.ac.uk)
 
----
+
 
 
 ## 3a. Standard ethics
