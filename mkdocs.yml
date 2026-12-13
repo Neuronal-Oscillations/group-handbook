@@ -2,8 +2,8 @@ site_name: Neuronal Oscillations
 
 theme:
   name: material
-  logo: assets/NeuOsc-favicon-512.svg
-  favicon: assets/NeuOsc-favicon-512.svg
+  logo: assets/NeuOsc-favicon-512.png
+  favicon: assets/NeuOsc-favicon-512.png
   features:
     - navigation.tabs
     - navigation.sections
