@@ -61,7 +61,8 @@ New projects should be associated with a proposal to document the core of a give
 #### Funding Opportunities
 
 - [Central site for funding opportunities](https://unioxfordnexus.sharepoint.com/sites/OxIntranet-research-innovation/SitePages/finding-funding.aspx)  
-- [Other funding opportunities](https://unioxfordnexus-my.sharepoint.com/:x:/g/personal/psyc0293_ox_ac_uk/EcoLJo6Xx8NOtucnNnfrMdMBSoRztV3FRjrYrmrJabu6zw?e=lX26CS)  
+- [Other funding opportunities](https://unioxfordnexus-my.sharepoint.com/:x:/g/personal/psyc0293_ox_ac_uk/EcoLJo6Xx8NOtucnNnfrMdMBSoRztV3FRjrYrmrJabu6zw?e=lX26CS)
+- [Internal research funding](https://www.medsci.ox.ac.uk/research/internal-research-funding/internal-research-funding)
 
 ---
 
