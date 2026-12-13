@@ -3,13 +3,14 @@
 Information on setting up a study at OHBA. 
 
 ## Steps
-1. Secure funding
+1. Secure funding and develop Project Proposal
 2. Contact experimental support
 3. Apply for ethics
 4. Work-in-progress (WIP) talk
 5. Obtain experimental equipment and training 
 6. Obtain Calpendo project code
-7. Pilot
+7. Pilot study
+8. Fill study
 
 ## Project Proposal
 
