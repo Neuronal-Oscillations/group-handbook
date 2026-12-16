@@ -1,26 +1,26 @@
 # HR-Related Information
 
-### Annual Leave
+## Annual Leave
 Request via [HR Self-service](https://unioxfordnexus.sharepoint.com/sites/OXINTRANET-working-here/SitePages/Welcome-to-HR-Self-Service.aspx) for approval by PI.
 
-### Sickness
+## Sickness
 Notify PI and log via [HR Self-service](https://unioxfordnexus.sharepoint.com/sites/OXINTRANET-working-here/SitePages/Welcome-to-HR-Self-Service.aspx).
 
-### Personal Development Review (PDR)
+## Personal Development Review (PDR)
 Probation reviews and yearly PDRs are conducted with the PI and documented on [Simitive](https://psychiatrypdr.simitive.com/).
 
-### Personal Profile
+## Personal Profile
 Group members should keep their personal profile on the Oxford website up to date — see an [example here](https://www.psy.ox.ac.uk/people/ole-jensen). To update your profile, navigate to your page and log in at the upper right corner.
 
 Any problems please contact Communications colleague leusa.lloyd@ndcn.ox.ac.uk
 
 If you do not have a visible profile and would like one, please contact reception@psych.ox.ac.uk. Website profiles are offered to all staff, long-term visitors, honorary members as well as most of our graduate students (not taught or medical students at this time). Remember to email Reception again once you finished editing if need to make your profile ‘live’.
 
-### ORCID
+## ORCID
 Group members should update their ORCID with their Oxford University affiliation. See [this guidance](https://www.bodleian.ox.ac.uk/open-research/orcid) for more information.
 
-### Training 
-## All staff
+## Training 
+### All staff
 
 | Course (and description of specific staff who only need to undertake) | Frequency |
 |---|---|
@@ -36,7 +36,7 @@ Group members should update their ORCID with their Oxford University affiliation
 | **Implicit Bias in the workplace** (departmental training requirement) | At induction/ASAP and every 4 years |
 | **Training A-Z** — *For staff with specialist safety roles* | As determined by training module and line manager/supervisor |
 
-## Supervisors and managers only
+### Supervisors and managers only
 
 | Course (and description of specific staff who only need to undertake) | Frequency |
 |---|---|
@@ -47,7 +47,7 @@ Group members should update their ORCID with their Oxford University affiliation
 
 *The Department of Psychiatry also recommends The Confident Manager series for all managers, although this is not mandatory.*
 
-## Research staff and Postgraduate Research (PGR) students only
+### Research staff and Postgraduate Research (PGR) students only
 
 | Course (and description of specific staff who only need to undertake) | Frequency |
 |---|---|
@@ -56,7 +56,7 @@ Group members should update their ORCID with their Oxford University affiliation
 | **Consent Training** — *Individuals involved in obtaining informed consent from research participants must undertake training and be given support in the essential requirements of obtaining consent. This is also a legal requirement for CTIMPs and under the UK Policy Framework for Health & Social Care Research.* | Every 3 years. CIs or PIs are responsible for ensuring applicable staff have appropriate and up-to-date consent training and that evidence of completion is available for auditing purposes.<br><br>Training is also available through NIHR Learn. |
 | **Safeguarding training** — e.g. Oxfordshire Safeguarding Children Partnership Training (see ‘OSCP Courses’ drop-down for e-learning and webinars), *for all staff involved in research with at risk adults or children* | As determined by training module and your line manager/supervisor. |
 
-## Wider student training
+### Wider student training
 
 | Course (and description of students who only need to undertake) | Frequency |
 |---|---|
