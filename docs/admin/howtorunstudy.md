@@ -65,9 +65,15 @@ Every new project should have a proposal that documents the core of the study. T
 - [Other funding opportunities](https://unioxfordnexus-my.sharepoint.com/:x:/g/personal/psyc0293_ox_ac_uk/EcoLJo6Xx8NOtucnNnfrMdMBSoRztV3FRjrYrmrJabu6zw?e=lX26CS)
 - [Internal research funding](https://www.medsci.ox.ac.uk/research/internal-research-funding/internal-research-funding)
 
+## 2. External collaborations and Trusted Research
 
+For external collaborations (especially ones abroad), due diligence has to be done in terms of minimising risk prior to commencing any research. 
 
-## 2. Experimental support
+The University's Trusted Research team have a [comprehensive hub](https://unioxfordnexus.sharepoint.com/sites/ADMN-InternationalResearchCollaborations) that has a screening tool, training, and additional information. 
+
+An export license (taking up to 6 months to process) may have to be submitted to the UK government for high-risk collaborations. 
+
+## 3. Experimental support
 
 Every study run at OxCIN requires early contact with the relevant experimental support team. The team checks that the study is feasible, helps set up the lab (including manufacturing additional equipment) and helps plan the experiment. Contact the team for the equipment the study will use:
 
