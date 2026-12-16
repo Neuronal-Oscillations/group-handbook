@@ -71,7 +71,7 @@ Every new project should have a proposal that documents the core of the study. T
 
 Every study run at OxCIN requires early contact with the relevant experimental support team. The team checks that the study is feasible, helps set up the lab (including manufacturing additional equipment) and helps plan the experiment. Contact the team for the equipment the study will use:
 
-- **MEG / OPM-MEG / EEG**
+- **MEG / OPM-MEG**
   Dr Patricia Cambalova — [oxcin-meg-help@psych.ox.ac.uk](mailto:oxcin-meg-help@psych.ox.ac.uk)
 
 - **MRI / fMRI / MRS**
@@ -230,6 +230,8 @@ Follow the [OxCIN protocol](https://unioxfordnexus.sharepoint.com/:w:/r/sites/OX
 Running a MEG study does not require operator training; short researcher training is sufficient.
 
 [Rob Seymour](mailto:rob.seymour@psych.ox.ac.uk) currently trains all prospective OPM-MEG operators. Contact him to arrange training.
+
+**Currently, there is an expectation for all OPM-MEG researchers to undergo operator training due to operator shortage.**
 
 All MEG/OPM-MEG operators must complete Basic Life Support (BLS) training. Look out for BLS training opportunities within OxCIN.
 
