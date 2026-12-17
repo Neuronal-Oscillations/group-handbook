@@ -1,0 +1,1430 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../accessing-ARC/">
+      
+      
+        <link rel="next" href="../jupyterMNE/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/NeuOsc-favicon-512.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Initialise Settings and Folders - Neuronal Oscillations</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#initialise-settings-and-folders" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Neuronal Oscillations" class="md-header__button md-logo" aria-label="Neuronal Oscillations" data-md-component="logo">
+      
+  <img src="../../assets/NeuOsc-favicon-512.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Neuronal Oscillations
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Initialise Settings and Folders
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Group Handbook
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../admin/contacts/" class="md-tabs__link">
+          
+  
+  
+  Admin
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  Data Storage and Processing
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../hardware/CercaSOP/" class="md-tabs__link">
+          
+  
+  
+  Hardware
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Neuronal Oscillations" class="md-nav__button md-logo" aria-label="Neuronal Oscillations" data-md-component="logo">
+      
+  <img src="../../assets/NeuOsc-favicon-512.png" alt="logo">
+
+    </a>
+    Neuronal Oscillations
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Group Handbook
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Admin
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Admin
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contacts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/group-activities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Group Activities
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/howtorunstudy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to set up a study
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/hr-related-issues/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HR-Related Information
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/newstarters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    New starters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/publish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publishing research
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../admin/travel_and_conferences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Travel and conferences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Storage and Processing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Storage and Processing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A howto for using ARC and RFS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../accessing-ARC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accessing ARC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Initialise Settings and Folders
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Initialise Settings and Folders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steps
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-login" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Login
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-download-the-group-handbook-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Download the group-handbook Repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-set-up-the-system-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Set Up the System Environment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-configure-rfs-credentials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Configure RFS Credentials
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../jupyterMNE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running MNE Python on ARC Using Jupyter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MNE-Python-Installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installaton of MNE Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nog-functions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nog functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../OHBAservers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computing and Data Storage at OxCIN and OHBA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PCorMAC-to-RFS-data-transfer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transer of data betweeen ARC and Windows/MacOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RFS-to-ARC-datatransfer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Transfer Between RFS and ARC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rfs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RFS Storage of OHBA Imaging Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup-mamba-environment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up a mamba environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup-mne/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting Up MNE Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../using-vscode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Starting a VSCode server
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Hardware
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hardware/CercaSOP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OPM-MEG Lab Recording Steps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hardware/CercaTriggers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up a study on the Cerca OPM system
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hardware/eyetracker/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eyetracker
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hardware/MEGIN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MEGIN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hardware/printers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to set up the printers at OHBA and LaMB
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div id="mkdocs-encrypted-content" style="display:none">1qNM72OYfoOnYB9OsNhFAA==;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</div>
+<div id="mkdocs-decrypted-content" style="display:none">
+    <form id="mkdocs-decrypt-form" class="md-content__inner md-typeset">
+        <h1>This content is protected with AES encryption. </h1>
+        <p>Contact your administrator for access to this page.</p>
+        <input class="md-input" type="password" id="mkdocs-content-password" placeholder="Password">
+        
+        <p id="mkdocs-decrypt-msg"></p>
+    </form>
+</div>
+
+<script type="text/javascript">
+var encryptcontent_id = "encryptcontent_1";
+var encryptcontent_path = "Data-Storage-and-Processing/initialise/";
+var decryption_failure_message = "Invalid password.";
+var encryptcontent_keystore = ["A1iMAy1J3iF05KbHfbSFDA==;ZyDhZlXB6QTxR88X+STgvb/QhpknYpzGLtduMQgRGaZu2yz8OzSVCLFpKENSuUF6dJ14Gtc+Nso1z+veb3rvVEMKAbPs56u7xI6GnUGJSDRp+b0x+W9vhYWN/m1Nt2NB;jlo3N+PWrP9Ew8xv8uliiw=="];
+var encryptcontent_obfuscate = 0;
+
+const encryptcontent_event = new Event("encryptcontent_event");
+var encryptcontent_done = false;
+</script>
+<script type="module">
+if (!window.hasOwnProperty("init_decryptor")) {
+    import("../../assets/javascripts/decrypt-contents.js");
+} else {
+    init_decryptor();
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
