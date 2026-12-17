@@ -3,14 +3,14 @@
 Information on setting up a study at OHBA.
 
 ## Steps
-1. [Secure funding and develop a project proposal](#1-project-proposal)
-2. [Contact experimental support](#2-experimental-support)
-3. Apply for ethics: [standard](#3a-standard-ethics) or [NHS](#3b-nhs-ethics)
-4. [Give a work-in-progress (WIP) talk](#4-wip-presentation-at-oxcin-united)
-5. [Obtain experimental equipment and training](#5-obtaining-access-to-experimental-equipment)
-6. [Obtain a Calpendo project code](#6-obtain-a-calpendo-project-code-and-book-labs)
-7. [Pilot study](#7-piloting)
-8. [Full study](#8-full-study)
+1. [Developing a project proposal](#1-project-proposal)
+3. [Contact experimental support](#2-experimental-support)
+4. Apply for ethics: [standard](#3a-standard-ethics) or [NHS](#3b-nhs-ethics)
+5. [Give a work-in-progress (WIP) talk](#4-wip-presentation-at-oxcin-united)
+6. [Obtain experimental equipment and training](#5-obtaining-access-to-experimental-equipment)
+7. [Obtain a Calpendo project code](#6-obtain-a-calpendo-project-code-and-book-labs)
+8. [Pilot study](#7-piloting)
+9. [Full study](#8-full-study)
 
 ## 1. Project proposal
 
@@ -64,6 +64,8 @@ Every new project should have a proposal that documents the core of the study. T
 - [Central site for funding opportunities](https://unioxfordnexus.sharepoint.com/sites/OxIntranet-research-innovation/SitePages/finding-funding.aspx)
 - [Other funding opportunities](https://unioxfordnexus-my.sharepoint.com/:x:/g/personal/psyc0293_ox_ac_uk/EcoLJo6Xx8NOtucnNnfrMdMBSoRztV3FRjrYrmrJabu6zw?e=lX26CS)
 - [Internal research funding](https://www.medsci.ox.ac.uk/research/internal-research-funding/internal-research-funding)
+
+Help on developing [data management plan](https://dmp.researchdata.ox.ac.uk/)
 
 ## 2. External collaborations and Trusted Research
 
